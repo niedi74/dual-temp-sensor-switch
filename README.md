@@ -1,7 +1,6 @@
 # Temp-Logger — 2× Typ-J Thermoelement mit Failsafe-Umschaltung
 
-Stand-alone Projekt (eigener PlatformIO-Build, unabhängig vom
-Touchscreen-/Uhr-Projekt im Repo-Root). Läuft auf einem normalen
+Stand-alone Projekt (eigener PlatformIO-Build). Läuft auf einem normalen
 ESP32 DevKit (WROOM-32).
 
 ## Prinzip
@@ -80,7 +79,6 @@ CSV-Zeile (`millis;temp1_c;temp2_c`) auf die serielle Konsole geschrieben.
 ## Build
 
 ```
-cd templogger
 pio run -t upload
 pio device monitor
 ```

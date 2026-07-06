@@ -14,7 +14,7 @@
 //             /log.csv            Aufgezeichnete Werte als CSV
 //   - Seriell (115200): log:on | log:off | status
 //
-// Hardware siehe templogger/README.md.
+// Hardware siehe README.md.
 
 #include <Arduino.h>
 #include <SPI.h>
