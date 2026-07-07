@@ -3,6 +3,8 @@
 Stand-alone Projekt (eigener PlatformIO-Build). Läuft auf einem normalen
 ESP32 DevKit (WROOM-32).
 
+Ausführlicher Aufbau & Schaltplan: [`docs/SCHALTPLAN.md`](docs/SCHALTPLAN.md).
+
 ## Prinzip
 
 Zwei Typ-J-Thermoelemente (Zylinderkopf) laufen im Grundzustand über die
